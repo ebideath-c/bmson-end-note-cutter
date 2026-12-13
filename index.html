@@ -404,12 +404,12 @@
           <span class="big" id="dropBig">ここにドラッグ＆ドロップ</span>
           <span class="small" id="dropSmall">またはクリックして選択（複数ファイルOK）</span>
         </button>
-        <p class="note" id="privacyNote">処理はブラウザ内だけで行われ、ファイルが外部に送られることはありません</p>
+        <p class="note" id="privacyNote">この処理はブラウザ内だけで行われるので、選んだファイルが外部に送られることはありません</p>
         <input type="file" id="fileInput" accept=".bmson,.json,application/json" multiple hidden>
       </section>
 
       <section class="panel" aria-labelledby="h-th">
-        <h2 id="h-th"><span class="step">2</span><span id="stepThreshold">終点までの長さを決める</span></h2>
+        <h2 id="h-th"><span class="step">2</span><span id="stepThreshold">閾値（終点までの長さ）を決める</span></h2>
         <div class="pills" id="pills" role="radiogroup" aria-label="終点までの長さ"></div>
         <div class="custom-editor" id="customEditor" hidden>
           <div class="unit-toggle" id="unitToggle" role="radiogroup" aria-label="カスタム指定の単位">
@@ -451,10 +451,10 @@
         </label>
         <label class="opt">
           <input type="checkbox" id="optKeepExisting">
-          <span><span class="t" id="optKeepText">既存の終点が決めた長さより後ろにあるときは、そのまま残す</span></span>
+          <span><span class="t" id="optKeepText">既にある終点が閾値より後ろのときは、そのまま残す</span></span>
         </label>
         <div class="exclude">
-          <span class="t" id="excludeTitle">処理しない範囲</span>
+          <span class="t" id="excludeTitle">処理しない範囲を指定する</span>
           <p class="note measure-note" id="measureNote">小節番号は0から数えます</p>
           <div id="excludeRows"></div>
           <button type="button" class="exclude-add" id="excludeAdd">＋ 範囲を追加</button>
@@ -525,8 +525,8 @@
       stepFile: "bmson ファイルを選ぶ",
       dropBig: "ここにドラッグ＆ドロップ",
       dropSmall: "またはクリックして選択（複数ファイルOK）",
-      privacy: "処理はブラウザ内だけで行われ、ファイルが外部に送られることはありません",
-      stepThreshold: "終点までの長さを決める",
+      privacy: "この処理はブラウザ内だけで行われるので、選んだファイルが外部に送られることはありません",
+      stepThreshold: "閾値（終点までの長さ）を決める",
       thresholdAria: "終点までの長さ",
       bar: function(d){ return d === 1 ? "1小節" : "1/" + d + "小節"; },
       custom: "カスタム",
@@ -546,8 +546,8 @@
       changelog: "更新ログ",
       stepOptions: "オプション",
       optLn: "ロングノーツ（LN）は始点から測る",
-      optKeep: "既存の終点が決めた長さより後ろにあるときは、そのまま残す",
-      excludeTitle: "処理しない範囲",
+      optKeep: "既にある終点が閾値より後ろのときは、そのまま残す",
+      excludeTitle: "処理しない範囲を指定する",
       measureUnit: "小節",
       addRange: "＋ 範囲を追加",
       measureNote: "小節番号は0から数えます",
